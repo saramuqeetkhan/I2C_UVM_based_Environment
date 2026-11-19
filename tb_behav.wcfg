@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_tb_sv " />
+            <top_module name="glbl" />
+            <top_module name="std" />
+            <top_module name="tb" />
+            <top_module name="uvm_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="162,215.782 ns"></ZoomStartTime>
+      <ZoomEndTime time="165,417.783 ns"></ZoomEndTime>
+      <Cursor1Time time="164,930.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="177"></NameColumnWidth>
+      <ValueColumnWidth column_width="90"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="27" />
+   <wvobject fp_name="/tb/i2c_dut/dut2/w_data1" type="array">
+      <obj_property name="ElementShortName">w_data1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_data1[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/startbit" type="logic">
+      <obj_property name="ElementShortName">startbit</obj_property>
+      <obj_property name="ObjectShortName">startbit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/scl_d" type="logic">
+      <obj_property name="ElementShortName">scl_d</obj_property>
+      <obj_property name="ObjectShortName">scl_d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/scl_clk" type="logic">
+      <obj_property name="ElementShortName">scl_clk</obj_property>
+      <obj_property name="ObjectShortName">scl_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/address" type="array">
+      <obj_property name="ElementShortName">address[7:0]</obj_property>
+      <obj_property name="ObjectShortName">address[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/read_data" type="array">
+      <obj_property name="ElementShortName">read_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/w_data1" type="array">
+      <obj_property name="ElementShortName">w_data1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_data1[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/r_data" type="array">
+      <obj_property name="ElementShortName">r_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/state" type="array">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/scl_rising_edge" type="logic">
+      <obj_property name="ElementShortName">scl_rising_edge</obj_property>
+      <obj_property name="ObjectShortName">scl_rising_edge</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/scl_falling_edge" type="logic">
+      <obj_property name="ElementShortName">scl_falling_edge</obj_property>
+      <obj_property name="ObjectShortName">scl_falling_edge</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/state1" type="array">
+      <obj_property name="ElementShortName">state1[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state1[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/scl_falling_edge1" type="logic">
+      <obj_property name="ElementShortName">scl_falling_edge1</obj_property>
+      <obj_property name="ObjectShortName">scl_falling_edge1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/sda_out1" type="logic">
+      <obj_property name="ElementShortName">sda_out1</obj_property>
+      <obj_property name="ObjectShortName">sda_out1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/sda_in" type="logic">
+      <obj_property name="ElementShortName">sda_in</obj_property>
+      <obj_property name="ObjectShortName">sda_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/scl" type="logic">
+      <obj_property name="ElementShortName">scl</obj_property>
+      <obj_property name="ObjectShortName">scl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/sda" type="logic">
+      <obj_property name="ElementShortName">sda</obj_property>
+      <obj_property name="ObjectShortName">sda</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/sda_en1" type="logic">
+      <obj_property name="ElementShortName">sda_en1</obj_property>
+      <obj_property name="ObjectShortName">sda_en1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/sda_in1" type="logic">
+      <obj_property name="ElementShortName">sda_in1</obj_property>
+      <obj_property name="ObjectShortName">sda_in1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/sda_out" type="logic">
+      <obj_property name="ElementShortName">sda_out</obj_property>
+      <obj_property name="ObjectShortName">sda_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/scl_rising_edge1" type="logic">
+      <obj_property name="ElementShortName">scl_rising_edge1</obj_property>
+      <obj_property name="ObjectShortName">scl_rising_edge1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/op_addr1" type="array">
+      <obj_property name="ElementShortName">op_addr1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">op_addr1[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut1/r_data" type="array">
+      <obj_property name="ElementShortName">r_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_data[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/i2c_dut/dut2/r_data1" type="array">
+      <obj_property name="ElementShortName">r_data1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_data1[7:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+</wave_config>
